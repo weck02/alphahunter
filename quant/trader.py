@@ -71,6 +71,9 @@ def gateway_class(platform):
     elif platform == const.FTX:
         from quant.platform.ftx import FTXTrader as T
         return T
+    elif platform == const.LIGHTER:
+        from quant.platform.lighter import LighterTrader as T
+        return T
     else:
         return None
 
