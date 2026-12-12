@@ -24,6 +24,7 @@ HUOBI = "huobi"  # Huobi https://www.hbg.com/zh-cn/
 HUOBI_FUTURE = "huobi_future"  # Huobi Future https://www.hbdm.com/en-us/contract/exchange/
 GATE = "gate"  # Gate.io https://gateio.news/
 FTX = "ftx"
+LIGHTER = "lighter"  # Lighter perpetual DEX https://lighter.xyz
 
 # Market Types
 MARKET_TYPE_TRADE = "trade"
